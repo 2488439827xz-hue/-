@@ -1,9 +1,9 @@
 {
   "repositories": {
     "sickn33/agentic-awesome-skills": {
-      "stars": 50793,
-      "forks": 7371,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "stars": 50818,
+      "forks": 7378,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "linny006/awesome-agent-skills": {
       "stars": 45,
@@ -46,9 +46,9 @@
       "captured_at": "2026-09-10T01:24:12.137702+00:00"
     },
     "heilcheng/awesome-agent-skills": {
-      "stars": 6458,
-      "forks": 901,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "stars": 6461,
+      "forks": 906,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "VoltAgent/awesome-agent-skills": {
       "stars": 37654,
@@ -66,9 +66,9 @@
       "captured_at": "2026-10-12T02:37:17.675823+00:00"
     },
     "CherryHQ/cherry-studio": {
-      "stars": 53937,
-      "forks": 5277,
-      "captured_at": "2026-11-28T04:55:41.126037+00:00"
+      "stars": 54116,
+      "forks": 5323,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "K-Dense-AI/scientific-agent-skills": {
       "stars": 58267,
@@ -206,9 +206,9 @@
       "captured_at": "2026-10-02T02:32:08.159309+00:00"
     },
     "apify/agent-skills": {
-      "stars": 2533,
+      "stars": 2534,
       "forks": 287,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "simota/agent-skills": {
       "stars": 101,
@@ -286,9 +286,9 @@
       "captured_at": "2026-09-27T01:43:38.929290+00:00"
     },
     "GarethManning/education-agent-skills": {
-      "stars": 1066,
+      "stars": 1073,
       "forks": 148,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "Vivswan/skills": {
       "stars": 1,
@@ -391,9 +391,9 @@
       "captured_at": "2026-10-17T01:29:32.179822+00:00"
     },
     "MoizIbnYousaf/ai-agent-skills": {
-      "stars": 1163,
+      "stars": 1164,
       "forks": 139,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "mvanhorn/last30days-skill": {
       "stars": 75905,
@@ -450,30 +450,15 @@
       "forks": 0,
       "captured_at": "2026-11-01T02:31:11.028147+00:00"
     },
-    "haorantang97/LabKit": {
-      "stars": 4,
-      "forks": 0,
-      "captured_at": "2026-09-05T01:20:41.834105+00:00"
-    },
     "sandbaseai/awesome-workbuddy": {
       "stars": 2,
       "forks": 0,
       "captured_at": "2026-09-06T01:17:50.958755+00:00"
     },
-    "aminehaddad-git/presentation-skills": {
-      "stars": 1,
-      "forks": 0,
-      "captured_at": "2026-09-05T01:20:41.834105+00:00"
-    },
     "sandbaseai/workbuddy-skill": {
       "stars": 2,
       "forks": 1,
       "captured_at": "2026-09-08T01:21:25.324011+00:00"
-    },
-    "PyModel/research-stack-skill": {
-      "stars": 0,
-      "forks": 0,
-      "captured_at": "2026-09-05T01:20:41.834105+00:00"
     },
     "blueprint-conformance/bce": {
       "stars": 2,
@@ -484,11 +469,6 @@
       "stars": 7113,
       "forks": 577,
       "captured_at": "2026-11-01T02:31:11.028147+00:00"
-    },
-    "samber/cc-skills-golang": {
-      "stars": 3173,
-      "forks": 206,
-      "captured_at": "2026-09-05T01:20:41.834105+00:00"
     },
     "twostraws/Swift-Agent-Skills": {
       "stars": 3080,
@@ -651,9 +631,9 @@
       "captured_at": "2026-09-11T01:24:34.376409+00:00"
     },
     "gamedev-skills/awesome-gamedev-agent-skills": {
-      "stars": 12339,
-      "forks": 1303,
-      "captured_at": "2026-11-30T04:28:29.129983+00:00"
+      "stars": 13170,
+      "forks": 1395,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "nafeeur/MaskShift": {
       "stars": 2,
@@ -661,9 +641,9 @@
       "captured_at": "2026-09-18T01:25:46.124035+00:00"
     },
     "Kotlin/kotlin-agent-skills": {
-      "stars": 1156,
+      "stars": 1157,
       "forks": 46,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "starslingdev/skills": {
       "stars": 20,
@@ -2161,9 +2141,9 @@
       "captured_at": "2026-11-01T02:31:11.028147+00:00"
     },
     "LeoYeAI/agent-master-skills": {
-      "stars": 2220,
-      "forks": 336,
-      "captured_at": "2026-11-22T03:26:12.124407+00:00"
+      "stars": 2237,
+      "forks": 341,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "JuneYaooo/awesome-medical-ai-skills-cn": {
       "stars": 33,
@@ -2556,9 +2536,9 @@
       "captured_at": "2026-11-12T04:06:25.099506+00:00"
     },
     "career-ops-hq/career-ops": {
-      "stars": 82027,
-      "forks": 15057,
-      "captured_at": "2026-11-12T04:06:25.099506+00:00"
+      "stars": 86440,
+      "forks": 15796,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "scavio-ai/skills": {
       "stars": 136,
@@ -2961,9 +2941,9 @@
       "captured_at": "2026-11-22T03:26:12.124407+00:00"
     },
     "heygen-com/hyperframes": {
-      "stars": 95324,
-      "forks": 8995,
-      "captured_at": "2026-12-03T22:16:25.452128+00:00"
+      "stars": 95643,
+      "forks": 9040,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "originaleric/digcrawl": {
       "stars": 324,
@@ -3111,9 +3091,9 @@
       "captured_at": "2026-11-28T04:55:41.126037+00:00"
     },
     "nexu-io/opengame": {
-      "stars": 4889,
-      "forks": 732,
-      "captured_at": "2026-12-02T18:27:26.696475+00:00"
+      "stars": 5373,
+      "forks": 822,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     },
     "LocalSymmetry/lofn": {
       "stars": 24,
@@ -3459,6 +3439,66 @@
       "stars": 10,
       "forks": 0,
       "captured_at": "2026-12-03T22:16:25.452128+00:00"
+    },
+    "theonly1me/shadowclone": {
+      "stars": 30,
+      "forks": 3,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "dagoSte/code-graph": {
+      "stars": 4,
+      "forks": 0,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "niksavis/basicly": {
+      "stars": 2,
+      "forks": 1,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "loyjoy/loyjoy-skills": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "nesyeklaf/agent-rails": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "alchaincyf/huashu-skills": {
+      "stars": 2388,
+      "forks": 320,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "alchaincyf/nuwa-skill": {
+      "stars": 39721,
+      "forks": 5031,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "alchaincyf/darwin-skill": {
+      "stars": 7151,
+      "forks": 736,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "ClawBio/ClawBio": {
+      "stars": 1203,
+      "forks": 309,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "ttfake92-lab/skills": {
+      "stars": 352,
+      "forks": 49,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "AsyrafHussin/agent-skills": {
+      "stars": 116,
+      "forks": 15,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "motherduckdb/agent-skills": {
+      "stars": 62,
+      "forks": 7,
+      "captured_at": "2026-12-04T11:39:35.083115+00:00"
     }
   }
 }
