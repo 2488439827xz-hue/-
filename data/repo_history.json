@@ -1,9 +1,9 @@
 {
   "repositories": {
     "sickn33/agentic-awesome-skills": {
-      "stars": 50818,
-      "forks": 7378,
-      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+      "stars": 50895,
+      "forks": 7394,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "linny006/awesome-agent-skills": {
       "stars": 45,
@@ -21,9 +21,9 @@
       "captured_at": "2026-11-24T07:03:40.881546+00:00"
     },
     "zhuyansen/agent-skills-hub": {
-      "stars": 509,
+      "stars": 529,
       "forks": 60,
-      "captured_at": "2026-11-25T05:38:30.024198+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "smith-horn/skillsmith": {
       "stars": 77,
@@ -35,20 +35,15 @@
       "forks": 1,
       "captured_at": "2026-10-28T02:32:59.978325+00:00"
     },
-    "timharris707/skills": {
-      "stars": 1,
-      "forks": 0,
-      "captured_at": "2026-09-06T01:17:50.958755+00:00"
-    },
     "dbt-labs/dbt-agent-skills": {
       "stars": 708,
       "forks": 61,
       "captured_at": "2026-09-10T01:24:12.137702+00:00"
     },
     "heilcheng/awesome-agent-skills": {
-      "stars": 6461,
-      "forks": 906,
-      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+      "stars": 6468,
+      "forks": 909,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "VoltAgent/awesome-agent-skills": {
       "stars": 37654,
@@ -56,9 +51,9 @@
       "captured_at": "2026-11-30T04:28:29.129983+00:00"
     },
     "jaccen/Awesome-Gaussian-Skills": {
-      "stars": 194,
+      "stars": 200,
       "forks": 13,
-      "captured_at": "2026-11-29T03:54:25.427528+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "CALLE-AI/awesome-phone-call-agents": {
       "stars": 107,
@@ -121,9 +116,9 @@
       "captured_at": "2026-11-29T03:54:25.427528+00:00"
     },
     "magnus919/agent-skills": {
-      "stars": 158,
-      "forks": 19,
-      "captured_at": "2026-10-30T02:52:46.228646+00:00"
+      "stars": 206,
+      "forks": 26,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "h4vzz/awesome-ai-agent-skills": {
       "stars": 36,
@@ -196,9 +191,9 @@
       "captured_at": "2026-11-01T02:31:11.028147+00:00"
     },
     "synthesisengineering/synthesis-skills": {
-      "stars": 27,
+      "stars": 28,
       "forks": 4,
-      "captured_at": "2026-11-20T04:13:39.541404+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "Aditya923-c/xpoz-agent-skills": {
       "stars": 5,
@@ -206,9 +201,9 @@
       "captured_at": "2026-10-02T02:32:08.159309+00:00"
     },
     "apify/agent-skills": {
-      "stars": 2534,
+      "stars": 2536,
       "forks": 287,
-      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "simota/agent-skills": {
       "stars": 101,
@@ -286,9 +281,9 @@
       "captured_at": "2026-09-27T01:43:38.929290+00:00"
     },
     "GarethManning/education-agent-skills": {
-      "stars": 1073,
-      "forks": 148,
-      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+      "stars": 1096,
+      "forks": 151,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "Vivswan/skills": {
       "stars": 1,
@@ -360,11 +355,6 @@
       "forks": 0,
       "captured_at": "2026-09-12T01:29:20.782109+00:00"
     },
-    "zhangliang0115/ai-plugin": {
-      "stars": 0,
-      "forks": 0,
-      "captured_at": "2026-09-06T01:17:50.958755+00:00"
-    },
     "william-london/ownframework-loop": {
       "stars": 0,
       "forks": 0,
@@ -393,7 +383,7 @@
     "MoizIbnYousaf/ai-agent-skills": {
       "stars": 1164,
       "forks": 139,
-      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "mvanhorn/last30days-skill": {
       "stars": 75905,
@@ -450,11 +440,6 @@
       "forks": 0,
       "captured_at": "2026-11-01T02:31:11.028147+00:00"
     },
-    "sandbaseai/awesome-workbuddy": {
-      "stars": 2,
-      "forks": 0,
-      "captured_at": "2026-09-06T01:17:50.958755+00:00"
-    },
     "sandbaseai/workbuddy-skill": {
       "stars": 2,
       "forks": 1,
@@ -485,25 +470,10 @@
       "forks": 17,
       "captured_at": "2026-09-18T01:25:46.124035+00:00"
     },
-    "TheGoat395/Codex-Skills": {
-      "stars": 121,
-      "forks": 48,
-      "captured_at": "2026-09-06T01:17:50.958755+00:00"
-    },
     "andyvandaric/acs": {
       "stars": 19,
       "forks": 7,
       "captured_at": "2026-10-02T02:32:08.159309+00:00"
-    },
-    "ashfordeOU/aero-agent-roles": {
-      "stars": 0,
-      "forks": 0,
-      "captured_at": "2026-09-06T01:17:50.958755+00:00"
-    },
-    "batuta-ai/skills": {
-      "stars": 0,
-      "forks": 0,
-      "captured_at": "2026-09-06T01:17:50.958755+00:00"
     },
     "mrpulor-gh/nuphus": {
       "stars": 89,
@@ -1566,9 +1536,9 @@
       "captured_at": "2026-10-26T01:36:00.770820+00:00"
     },
     "jmagly/aiwg": {
-      "stars": 233,
-      "forks": 36,
-      "captured_at": "2026-12-02T18:27:26.696475+00:00"
+      "stars": 234,
+      "forks": 38,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "legioncodeinc/vibe-coding-tools": {
       "stars": 87,
@@ -1893,7 +1863,7 @@
     "Cassiiopeia/projectops": {
       "stars": 5,
       "forks": 6,
-      "captured_at": "2026-11-30T04:28:29.129983+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "dcc-mcp/dcc-pipeline-publish": {
       "stars": 1,
@@ -2408,7 +2378,7 @@
     "leynier/portifact": {
       "stars": 1,
       "forks": 0,
-      "captured_at": "2026-11-08T02:40:00.574799+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "damonleelcx/ai-social-network": {
       "stars": 1,
@@ -2941,9 +2911,9 @@
       "captured_at": "2026-11-22T03:26:12.124407+00:00"
     },
     "heygen-com/hyperframes": {
-      "stars": 95643,
-      "forks": 9040,
-      "captured_at": "2026-12-04T11:39:35.083115+00:00"
+      "stars": 96296,
+      "forks": 9147,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "originaleric/digcrawl": {
       "stars": 324,
@@ -3086,9 +3056,9 @@
       "captured_at": "2026-11-26T05:22:59.726575+00:00"
     },
     "omnimux-ai/omnimux-client": {
-      "stars": 147,
-      "forks": 4,
-      "captured_at": "2026-11-28T04:55:41.126037+00:00"
+      "stars": 174,
+      "forks": 5,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "nexu-io/opengame": {
       "stars": 5373,
@@ -3143,7 +3113,7 @@
     "jcaiagent7143-ui/linkdigest-mcp": {
       "stars": 5,
       "forks": 0,
-      "captured_at": "2026-11-28T04:55:41.126037+00:00"
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     },
     "Flagrare/agent-skills": {
       "stars": 15,
@@ -3499,6 +3469,51 @@
       "stars": 62,
       "forks": 7,
       "captured_at": "2026-12-04T11:39:35.083115+00:00"
+    },
+    "igmarin/rails-agent-skills": {
+      "stars": 29,
+      "forks": 8,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "stancsz/second-brain": {
+      "stars": 9,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "BansheeTech/Connsect": {
+      "stars": 4,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "BwL1289/ai-vc-skills": {
+      "stars": 4,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "facucorona/stepped-approach-AI-skill": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "pcchbdhwu/agy-hive-studio": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "pcchbdhwu/multisim-lab-kit": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "viewgum/skills": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
+    },
+    "liangyouyiji-dev/jnbox-skills": {
+      "stars": 0,
+      "forks": 0,
+      "captured_at": "2026-12-06T04:14:59.480570+00:00"
     }
   }
 }
